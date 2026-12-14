@@ -1,6 +1,6 @@
 # McCallum Clarke
 
-## Full-Stack & Applied AI Engineer
+## Backend & Applied AI Engineer · Full-Stack Product Delivery
 
 **Product Systems • APIs • Data Pipelines • Integrations • Intelligent Automation**
 
@@ -23,11 +23,16 @@ My strongest technical differentiation is in **end-to-end product ownership comb
 
 ### Engineering portfolio
 
-My public engineering portfolio connects verified capabilities to standalone source-level proof systems:
+My public engineering portfolio connects implemented product systems, a production-derived backend reliability case study, and four standalone engineering demonstrations:
 
 **[View Engineering Portfolio →](https://github.com/vantablade-ai/engineering-portfolio)**
 
-### Public engineering proofs
+### Featured production-derived case study
+
+**[Backend Reliability Engineering — Reactive Radar](https://github.com/vantablade-ai/backend-reliability-case-study)**  
+Production-derived Python/PostgreSQL reliability patterns: revision-aware idempotency, `FOR UPDATE SKIP LOCKED` claims, expiring leases and fencing, durable retries, notification deduplication, and safe diagnostics. Public examples are faithful adaptations using synthetic data, not private production source. Recorded verification: 26 Python tests passed; 18 PostgreSQL integration tests skipped pending execution.
+
+### Standalone engineering proofs
 
 **[Reliable Data Intake Pipeline](https://github.com/vantablade-ai/reliable-data-intake-pipeline)**  
 Multi-provider intake with validation, canonical normalization, conservative deduplication, idempotency, provenance, and deterministic routing.

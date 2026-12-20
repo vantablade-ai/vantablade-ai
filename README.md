@@ -23,9 +23,14 @@ My strongest technical differentiation is in **end-to-end product ownership comb
 
 ### Engineering portfolio
 
-My public engineering portfolio connects implemented product systems, a production-derived backend reliability case study, and four standalone engineering demonstrations:
+My public engineering portfolio connects implemented product systems, a production-derived backend reliability case study, a domain-specific human performance engineering proof, and four foundational standalone engineering demonstrations:
 
 **[View Engineering Portfolio →](https://github.com/vantablade-ai/engineering-portfolio)**
+
+### Featured Human Performance Technology
+
+**[Performance Data Reliability Engine](https://github.com/vantablade-ai/performance-data-reliability-engine)**  
+Domain-specific engineering proof for reliable athlete measurement pipelines across training hardware, endurance systems, and wearables. Demonstrates multi-provider ingestion, explicit athlete/session identity mapping, revision-aware reconciliation, metric authority, auditable measurement history, and deterministic performance analytics. Verified with 45 automated tests and successful CI across Python 3.11–3.14 using synthetic data. Designed as a local engineering demonstration, not a production athlete-data service.
 
 ### Featured production-derived case study
 

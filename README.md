@@ -1,87 +1,75 @@
 # McCallum Clarke
 
-## Backend & Applied AI Engineer · Full-Stack Product Delivery
+**Software & Applied AI Engineer | Human Performance Technology | Founder, VantaBlade**
 
-**Product Systems • APIs • Data Pipelines • Integrations • Intelligent Automation**
+### Advancing human performance through engineering and AI.
 
-I build complete product systems across frontend, backend, data, integrations, workflow state, persistence, operational tooling, and applied AI.
+My work sits at the intersection of athletic performance, software engineering and artificial intelligence.
 
-My strongest technical differentiation is in **end-to-end product ownership combined with deep backend, data/workflow reliability, integrations, automation, and controlled applied AI engineering**.
+I'm particularly interested in how technology can deepen our understanding of the relationship between training stimuli, individual adaptation and performance outcomes.
 
-### What I build
+Through my own athletic pursuits, I've developed an appreciation for the complexity of human performance and the importance of understanding individual responses rather than relying solely on generalized approaches.
 
-- Full-stack SaaS products and internal tools
-- React / Next.js / TypeScript product interfaces
-- Python / FastAPI backend systems and APIs
-- PostgreSQL / Supabase data and authorization workflows
-- Data ingestion, normalization, deduplication, and reliability systems
-- OAuth, webhooks, and external-provider integrations
-- Background jobs, retries, recovery, and workflow-state systems
-- Evidence-grounded and schema-constrained AI workflows
-- Human-in-the-loop review and approval systems
-- Analytics, reporting, document, and operational automation
+Through VantaBlade, I'm translating that interest into engineering systems that address real challenges within the human performance industry — from the reliability of athlete measurements to the intelligent interpretation of performance data.
 
-### Engineering portfolio
+The objective is to bridge the gap between what we can measure, what we can understand and how that understanding can help us perform better.
 
-My public engineering portfolio connects implemented product systems, a production-derived backend reliability case study, a domain-specific human performance engineering proof, and four foundational standalone engineering demonstrations:
+---
 
-**[View Engineering Portfolio →](https://github.com/vantablade-ai/engineering-portfolio)**
+## Human Performance Technology
 
-### Featured Human Performance Technology
+Building reliable and intelligent systems across the human performance ecosystem.
 
-**[Performance Data Reliability Engine](https://github.com/vantablade-ai/performance-data-reliability-engine)**  
-Domain-specific engineering proof for reliable athlete measurement pipelines across training hardware, endurance systems, and wearables. Demonstrates multi-provider ingestion, explicit athlete/session identity mapping, revision-aware reconciliation, metric authority, auditable measurement history, and deterministic performance analytics. Verified with 45 automated tests and successful CI across Python 3.11–3.14 using synthetic data. Designed as a local engineering demonstration, not a production athlete-data service.
+My engineering focus includes:
 
-### Featured production-derived case study
+- Athlete data infrastructure and integrations
+- Performance measurement and analytics
+- Individual performance and adaptation modeling
+- Evidence-grounded AI and decision support
+- Personalized training technology
+- Reliable backend and full-stack performance platforms
 
-**[Backend Reliability Engineering — Reactive Radar](https://github.com/vantablade-ai/backend-reliability-case-study)**  
-Production-derived Python/PostgreSQL reliability patterns: revision-aware idempotency, `FOR UPDATE SKIP LOCKED` claims, expiring leases and fencing, durable retries, notification deduplication, and safe diagnostics. Public examples are faithful adaptations using synthetic data, not private production source. Recorded verification: 26 Python tests passed; 18 PostgreSQL integration tests skipped pending execution.
+## Performance Engineering Portfolio
 
-### Standalone engineering proofs
+### [Performance Data Reliability Engine](https://github.com/vantablade-ai/performance-data-reliability-engine)
 
-**[Reliable Data Intake Pipeline](https://github.com/vantablade-ai/reliable-data-intake-pipeline)**  
-Multi-provider intake with validation, canonical normalization, conservative deduplication, idempotency, provenance, and deterministic routing.
+Reliable athlete measurement infrastructure across training hardware, endurance systems and wearables.
 
-**[Controlled AI Decision Pipeline](https://github.com/vantablade-ai/controlled-ai-decision-pipeline)**  
-Evidence-grounded AI reasoning with structured outputs, provenance, deterministic authority policy, and human approval gates.
+- Multi-provider data ingestion and normalization
+- Athlete and session identity resolution
+- Revision-aware reconciliation and measurement integrity
+- Traceable, deterministic performance analytics
+- Explicit measurement quality and source authority
 
-**[Reliable Webhook Workflow](https://github.com/vantablade-ai/reliable-webhook-workflow)**  
-HMAC-verified webhook intake with duplicate safety, background jobs, atomic claims, retries, leases, recovery, and dead-letter handling.
+**Verification:** 45 automated tests passed. Reproducible synthetic athlete data. Successful CI across Python 3.11–3.14.
 
-**[Signal-to-Content Automation Pipeline](https://github.com/vantablade-ai/signal-to-content-automation-pipeline)**  
-Resumable multi-stage automation with source normalization, structured AI stages, provenance, caching, invalidation, failure isolation, and media generation.
+[Explore the implementation →](https://github.com/vantablade-ai/performance-data-reliability-engine)
 
-### Core stack
+---
 
-`Python` · `FastAPI` · `PostgreSQL` · `Supabase` · `Pydantic` · `React` · `Next.js` · `TypeScript` · `REST APIs` · `OpenAI` · `OAuth` · `SQL` · `FFmpeg`
+## Engineering Philosophy
 
-### Engineering principles
+- Reliable intelligence begins with reliable data.
+- Performance is best understood within the context of the individual.
+- Measurements, observations and interpretations must remain distinguishable.
+- Uncertainty should be preserved, not concealed.
+- AI should extend human understanding, not replace human judgment.
+- Engineering claims should be supported by reproducible evidence.
 
-- Own the product boundary end to end when the problem requires it.
-- Define explicit contracts instead of relying on implicit behavior.
-- Keep frontend state separate from backend-authoritative state.
-- Use deterministic rules where deterministic rules are sufficient.
-- Make retryable operations idempotent and recoverable.
-- Preserve provenance across data and AI workflows.
-- Treat failure and ambiguity as explicit system states.
-- Constrain probabilistic AI with deterministic policy and human authority.
-- Match engineering claims to implemented evidence.
+## Engineering Capabilities
 
-### Work
+**Backend & Data:** Python, FastAPI, PostgreSQL, Supabase, APIs, data pipelines, provider integrations and reliable workflow systems.
 
-Available for:
+**Applied AI:** Evidence-grounded reasoning, structured outputs, deterministic policy, human-in-the-loop workflows and decision support.
 
-- full-stack product engineering
-- backend and API engineering
-- applied-AI product systems
-- SaaS applications and internal tools
-- data and integration pipelines
-- workflow automation
-- reliability hardening
-- technical subcontracting for agencies and product teams
+**Product Engineering:** React, Next.js, TypeScript, SaaS architecture, analytics and end-to-end software development.
 
-### Links
+[Explore my broader engineering portfolio →](https://github.com/vantablade-ai/engineering-portfolio)
 
-**Engineering:** [vantablade.io/engineering](https://www.vantablade.io/engineering)  
-**Portfolio:** [github.com/vantablade-ai/engineering-portfolio](https://github.com/vantablade-ai/engineering-portfolio)  
-**LinkedIn:** [McCallum Clarke](https://www.linkedin.com/in/mccallum-clarke-976161366/)
+## VantaBlade Engineering
+
+Solving commercial and technical challenges within human performance technology.
+
+Open to collaborating with companies and engineering teams developing technology that advances our understanding of human performance.
+
+[Website](https://www.vantablade.io) · [LinkedIn](https://www.linkedin.com/in/mccallum-clarke-976161366/)

@@ -29,21 +29,29 @@ My engineering focus includes:
 - Personalized training technology
 - Reliable backend and full-stack performance platforms
 
-## Performance Engineering Portfolio
+## Human Performance Engineering
 
-### [Performance Data Reliability Engine](https://github.com/vantablade-ai/performance-data-reliability-engine)
+Developing technology that strengthens the connection between performance measurement, interpretation and training decisions.
 
-Reliable athlete measurement infrastructure across training hardware, endurance systems and wearables.
+### [Performance Data Reliability System](https://github.com/vantablade-ai/performance-data-reliability-engine)
 
-- Multi-provider data ingestion and normalization
-- Athlete and session identity resolution
-- Revision-aware reconciliation and measurement integrity
-- Traceable, deterministic performance analytics
-- Explicit measurement quality and source authority
-
-**Verification:** 45 automated tests passed. Reproducible synthetic athlete data. Successful CI across Python 3.11–3.14.
+Reliable athlete data infrastructure across training hardware, endurance systems and wearable technologies. The system reconciles measurements from multiple sources, accounts for historical corrections and preserves measurement quality and provenance, providing a trustworthy foundation for analytics and AI.
 
 [Explore the implementation →](https://github.com/vantablade-ai/performance-data-reliability-engine)
+
+### [Performance Decision Intelligence System](https://github.com/vantablade-ai/performance-decision-intelligence-engine)
+
+AI-assisted performance analytics and coach-reviewed training decisions, grounded in reliable athlete data. The system combines deterministic sports analytics, evidence-grounded AI reasoning and controlled execution. It checks whether proposed adjustments remain valid when measurements, training plans or coaching constraints change.
+
+An interactive synthetic training environment lets readers explore the effects of weight, repetitions, sets, velocity and measurement quality on decisions. The default demo uses a deterministic mock; an optional OpenAI integration is implemented but has not been evaluated live.
+
+[Explore the implementation →](https://github.com/vantablade-ai/performance-decision-intelligence-engine)
+
+### Connecting measurement and intelligence
+
+Reliable data establishes what we can trust about an athlete's performance. Decision intelligence builds on that foundation to support how we interpret and act on those measurements.
+
+Together, these implementations explore how engineering and AI can support more dependable performance technology.
 
 ---
 

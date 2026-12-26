@@ -33,23 +33,23 @@ My engineering focus includes:
 
 Developing technology that strengthens the connection between performance measurement, interpretation and training decisions.
 
-### [Performance Data Reliability System](https://github.com/vantablade-ai/performance-data-reliability-engine)
+### [Performance Data Reliability System](https://github.com/vantablade-ai/performance-data-reliability-system)
 
 Reliable athlete data infrastructure across training hardware, endurance systems and wearable technologies. The system reconciles measurements from multiple sources, accounts for historical corrections and preserves measurement quality and provenance, providing a trustworthy foundation for analytics and AI.
 
-[Explore the implementation →](https://github.com/vantablade-ai/performance-data-reliability-engine)
+[Explore the implementation →](https://github.com/vantablade-ai/performance-data-reliability-system)
 
-### [Performance Decision Intelligence System](https://github.com/vantablade-ai/performance-decision-intelligence-engine)
+### [Performance Decision Intelligence System](https://github.com/vantablade-ai/performance-decision-intelligence-system)
 
-AI-assisted performance analytics and coach-reviewed training decisions, grounded in reliable athlete data. The system combines deterministic sports analytics, evidence-grounded AI reasoning and controlled execution. It checks whether proposed adjustments remain valid when measurements, training plans or coaching constraints change.
+AI-assisted longitudinal performance investigation, evidence-grounded interpretation and coach-reviewed training decisions. The system combines deterministic sports analytics, nine read-only analytical tools and controlled AI orchestration to explore performance patterns, competing explanations and measurement limitations.
 
-An interactive synthetic training environment lets readers explore the effects of weight, repetitions, sets, velocity and measurement quality on decisions. The default demo uses a deterministic mock; an optional OpenAI integration is implemented but has not been evaluated live.
+The interactive local workspaces demonstrate ten synthetic athlete histories, version-bound evidence, report comparisons and a separate approval and execution lifecycle. The optional OpenAI integration is implemented and transport-tested; live-model reasoning quality and scientific usefulness remain unverified.
 
-[Explore the implementation →](https://github.com/vantablade-ai/performance-decision-intelligence-engine)
+[Explore the implementation →](https://github.com/vantablade-ai/performance-decision-intelligence-system)
 
 ### Connecting measurement and intelligence
 
-Reliable data establishes what we can trust about an athlete's performance. Decision intelligence builds on that foundation to support how we interpret and act on those measurements.
+Reliable data establishes what we can trust about an athlete's performance. Decision intelligence builds on that foundation to investigate performance trends, preserve uncertainty and support coach-reviewed actions. An optional tool connects the original versioned strength-session export to the investigation context.
 
 Together, these implementations explore how engineering and AI can support more dependable performance technology.
 
@@ -68,7 +68,7 @@ Together, these implementations explore how engineering and AI can support more 
 
 **Backend & Data:** Python, FastAPI, PostgreSQL, Supabase, APIs, data pipelines, provider integrations and reliable workflow systems.
 
-**Applied AI:** Evidence-grounded reasoning, structured outputs, deterministic policy, human-in-the-loop workflows and decision support.
+**Applied AI:** Context engineering, analytical tool calling, bounded model orchestration, structured outputs, evidence-grounded reasoning, evaluation and human-in-the-loop decision support.
 
 **Product Engineering:** React, Next.js, TypeScript, SaaS architecture, analytics and end-to-end software development.
 
@@ -76,7 +76,7 @@ Together, these implementations explore how engineering and AI can support more 
 
 ## VantaBlade Engineering
 
-Solving commercial and technical challenges within human performance technology.
+Developing reliable data infrastructure, applied AI and decision-support systems for human performance technology.
 
 Open to collaborating with companies and engineering teams developing technology that advances our understanding of human performance.
 
